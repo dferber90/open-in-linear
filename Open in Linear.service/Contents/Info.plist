@@ -4,26 +4,45 @@
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>OpenInLinear</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.dferber.services.open-in-linear</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
 	<key>CFBundleName</key>
 	<string>Open in Linear</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.1</string>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSBackgroundOnly</key>
+	<true/>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
 	<key>NSServices</key>
 	<array>
 		<dict>
+			<key>NSExecutable</key>
+			<string>OpenInLinear</string>
 			<key>NSMenuItem</key>
 			<dict>
 				<key>default</key>
 				<string>Open in Linear</string>
 			</dict>
 			<key>NSMessage</key>
-			<string>runWorkflowAsService</string>
+			<string>openInLinear</string>
+			<key>NSPortName</key>
+			<string>OpenInLinear</string>
 			<key>NSSendTypes</key>
 			<array>
 				<string>public.url</string>
+				<string>public.html</string>
+				<string>public.rtf</string>
 				<string>public.utf8-plain-text</string>
+				<string>NSStringPboardType</string>
 			</array>
 		</dict>
 	</array>
