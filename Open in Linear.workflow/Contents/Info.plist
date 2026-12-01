@@ -9,7 +9,7 @@
 	<key>CFBundleName</key>
 	<string>Open in Linear</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0</string>
+	<string>1.1</string>
 	<key>NSServices</key>
 	<array>
 		<dict>
