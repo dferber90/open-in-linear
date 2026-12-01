@@ -2,6 +2,12 @@
 
 Open a GitHub pull request in the [Linear](https://linear.app) desktop app from the macOS **Services** menu.
 
+These days I find myself reviewing a ton of pull requests using Linear's desktop app as it has the best review experience. But all pull request links open in GitHub by default. So I built this service which allows you to open any GitHub link directly in Linear by simply right-clicking the link, select then **Services**, then **Open In Linear**
+
+<img width="612" height="226" alt="CleanShot 2026-12-01 at 09 09 47" src="https://github.com/user-attachments/assets/631e037a-5995-4fe9-bf47-594bc57e3482" />
+
+## How it works
+
 The service changes this URL:
 
 ```text
